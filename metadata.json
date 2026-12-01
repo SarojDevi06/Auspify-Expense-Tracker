@@ -1,0 +1,6 @@
+{
+  "name": "Auspify Expense Tracker",
+  "description": "Full-stack personal income, expense, transaction, and financial reporting web application built with React, Express, and SQLite.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "auspify-expense-tracker-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend REST API for Auspify Expense Tracker using Express, SQLite (better-sqlite3), JWT, and bcryptjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js --standalone --port=5000",
+    "dev": "node --watch server.js --standalone --port=5000"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
